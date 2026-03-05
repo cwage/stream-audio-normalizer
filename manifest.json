@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Stream Audio Normalizer",
+  "version": "1.0",
+  "description": "Per-site dynamic audio compression. Boost quiet streams and videos without blowing your ears out on other sources.",
+  "permissions": ["storage", "activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon48.png"
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
